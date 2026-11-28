@@ -1,8 +1,8 @@
 # Awesome Clojure with stars
 
 * [Awesome products in Clojure](#awesome-products-in-clojure)
-  * [Metabase](https://github.com/metabase/metabase) ⭐ 50,626 | 🐛 4,828 | 🌐 Clojure | 📅 2026-11-27
-  * [Jepsen](https://github.com/jepsen-io/jepsen) ⭐ 7,607 | 🐛 70 | 🌐 Clojure | 📅 2026-11-24
+  * [Metabase](https://github.com/metabase/metabase) ⭐ 50,650 | 🐛 4,966 | 🌐 Clojure | 📅 2026-11-28
+  * [Jepsen](https://github.com/jepsen-io/jepsen) ⭐ 7,606 | 🐛 70 | 🌐 Clojure | 📅 2026-11-24
   * [Nightcode](https://github.com/oakes/Nightcode) ⚠️ Archived: An IDE for Clojure (archived)
   * [Liquid (Text Editor)](https://github.com/mogenslund/liquid) ⭐ 970 | 🐛 10 | 🌐 Clojure | 📅 2022-03-11
   * [Braid](https://github.com/braidchat/braid) ⭐ 937 | 🐛 39 | 🌐 Clojure | 📅 2026-01-22: a team-chat app with a novel UI that leads to better conversations
@@ -27,7 +27,7 @@
   * [CircleCI](https://circleci.com/)
 
 * [Awesome SaaS (partially OSS) in Clojure](#awesome-saas-in-clojure)
-  * [Logseq](https://github.com/logseq/logseq) ⭐ 45,732 | 🐛 919 | 🌐 Clojure | 📅 2026-11-27: knowledge management and collaboration (open frontend)
+  * [Logseq](https://github.com/logseq/logseq) ⭐ 45,736 | 🐛 918 | 🌐 Clojure | 📅 2026-11-28: knowledge management and collaboration (open frontend)
 
 * [Languages written with Clojure](#languages-written-with-clojure)
   * [mal](https://github.com/kanaka/mal/tree/master/impls/clojure) ⭐ 10,775 | 🐛 58 | 🌐 Assembly | 📅 2025-10-22
@@ -97,7 +97,7 @@
 *Answers why the lisp shines, killer features in action*
 
 * [core.async](https://github.com/clojure/core.async) ⭐ 2,054 | 🐛 2 | 🌐 Clojure | 📅 2026-06-12 - transforms AST into CSP programs
-* [meander](https://github.com/noprompt/meander) ⭐ 986 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08 - transparent data transformation using datastructure pattermatching
+* [meander](https://github.com/noprompt/meander) ⭐ 987 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08 - transparent data transformation using datastructure pattermatching
 * [missionary](https://github.com/leonoel/missionary) ⭐ 801 | 🐛 50 | 🌐 Clojure | 📅 2026-11-05 - a reactive dataflow programming toolkit
 * [cloroutine](https://github.com/leonoel/cloroutine) ⭐ 241 | 🐛 11 | 🌐 Clojure | 📅 2025-12-20 - suspends and continuations (coroutines)
 * [proteus](https://github.com/ztellman/proteus) ⚠️ Archived - introduce mutable variables (don't use, just learn how to map your mind into immutable world)
@@ -109,8 +109,8 @@
 * [specter](https://github.com/redplanetlabs/specter) ⭐ 2,629 | 🐛 37 | 🌐 Clojure | 📅 2025-09-30: an elegant API for querying and transforming nested and recursive data
 * [Hitchhiker Tree](https://github.com/datacrypt-project/hitchhiker-tree) ⭐ 1,221 | 🐛 18 | 🌐 Clojure | 📅 2018-07-22: create fast, snapshottable, massively scalable databases
 * [bifurcan](https://github.com/lacuna/bifurcan) ⭐ 1,021 | 🐛 3 | 🌐 Java | 📅 2026-10-17: linear map/set/list (stores entries contiguously in memory), ;writtern in java, but test suite (read: usage examples) [in clojure](https://github.com/lacuna/bifurcan/blob/master/test/bifurcan) ⭐ 1,021 | 🐛 3 | 🌐 Java | 📅 2026-10-17
-* [meander](https://github.com/noprompt/meander) ⭐ 986 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08: transparent data transformation (defined as pattern-matching)
-* [Durable Queue](https://github.com/Factual/durable-queue) ⭐ 408 | 🐛 6 | 🌐 Clojure | 📅 2026-11-25: queue persisted on disk
+* [meander](https://github.com/noprompt/meander) ⭐ 987 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08: transparent data transformation (defined as pattern-matching)
+* [Durable Queue](https://github.com/Factual/durable-queue) ⭐ 408 | 🐛 2 | 🌐 Clojure | 📅 2026-11-28: queue persisted on disk
 * [Ordered](https://github.com/amalloy/ordered) ⭐ 271 | 🐛 2 | 🌐 Clojure | 📅 2026-11-03: ordered sets and maps
 * [Duratom](https://github.com/jimpil/duratom) ⭐ 234 | 🐛 1 | 🌐 Clojure | 📅 2023-12-09: persisted atoms
 * [Finger Tree](https://github.com/clojure/data.finger-tree) ⭐ 222 | 🐛 1 | 🌐 Clojure | 📅 2025-12-30: double-list, counted-double-list, counted-sorted-set
@@ -125,7 +125,7 @@
 * [Compojure](https://github.com/weavejester/compojure) ⭐ 4,115 | 🐛 7 | 🌐 Clojure | 📅 2025-09-15
 * [Pedestal](https://github.com/pedestal/pedestal) ⭐ 2,781 | 🐛 17 | 🌐 Clojure | 📅 2026-11-27
 * [Fulcro](https://github.com/fulcrologic/fulcro) ⭐ 1,614 | 🐛 1 | 🌐 Clojure | 📅 2026-10-31
-* [Reitit](https://github.com/metosin/reitit) ⭐ 1,593 | 🐛 81 | 🌐 Clojure | 📅 2026-11-20
+* [Reitit](https://github.com/metosin/reitit) ⭐ 1,593 | 🐛 81 | 🌐 Clojure | 📅 2026-11-28
 * [Duct](https://github.com/weavejester/duct) ⭐ 1,155 | 🐛 12 | 🌐 Clojure | 📅 2025-10-09
 * [Compojure-api](https://github.com/metosin/compojure-api) ⭐ 1,123 | 🐛 54 | 🌐 Clojure | 📅 2024-11-04
 * [yada](https://github.com/juxt/yada) ⭐ 733 | 🐛 115 | 🌐 HTML | 📅 2023-04-06
@@ -155,7 +155,7 @@
 
 * [Leiningen](https://github.com/technomancy/leiningen) ⭐ 7,292 | 🐛 94 | 🌐 Clojure | 📅 2026-11-11
 * [shadow-cljs](https://github.com/thheller/shadow-cljs) ⭐ 2,410 | 🐛 43 | 🌐 Clojure | 📅 2026-11-12 (Clojurescript)
-* [Boot](https://github.com/boot-clj/boot) ⭐ 1,749 | 🐛 112 | 🌐 Clojure | 📅 2021-04-22
+* [Boot](https://github.com/boot-clj/boot) ⭐ 1,747 | 🐛 112 | 🌐 Clojure | 📅 2021-04-22
 * [clojurephant](https://github.com/clojurephant/clojurephant) ⚠️ Archived (Gradle plugin)
 * [tools.build](https://www.clojure.org/guides/tools_build)
   * [build.simple](https://github.com/gnl/build.simple) ⭐ 33 | 🐛 0 | 🌐 Clojure | 📅 2023-11-08
@@ -193,7 +193,7 @@
 
 * [ring](https://github.com/ring-clojure/ring) ⭐ 3,891 | 🐛 40 | 🌐 Clojure | 📅 2026-11-10 : HTTP server abstraction
 * [aleph](https://github.com/clj-commons/aleph) ⭐ 2,591 | 🐛 50 | 🌐 Clojure | 📅 2026-08-24 : Async client/server based on Netty, with defaults for HTTP, TCP and UDP
-* [http-kit](https://github.com/http-kit/http-kit) ⭐ 2,566 | 🐛 36 | 🌐 Java | 📅 2026-11-22 : Simple, high-performance event-driven HTTP client and server
+* [http-kit](https://github.com/http-kit/http-kit) ⭐ 2,565 | 🐛 36 | 🌐 Java | 📅 2026-11-22 : Simple, high-performance event-driven HTTP client and server
 * [clj-http](https://github.com/dakrone/clj-http) ⭐ 1,826 | 🐛 68 | 🌐 Clojure | 📅 2026-07-30 :  Apache HttpComponents client wrapper
 * [hato](https://github.com/gnarroway/hato) ⭐ 422 | 🐛 22 | 🌐 Clojure | 📅 2025-07-16 : An HTTP client for Clojure, wrapping JDK 11's HttpClient
 * [kvlt](https://github.com/nervous-systems/kvlt) ⚠️ Archived : Uniform, asychronous client interface for HTTP across JVM / Node / browsers
@@ -203,10 +203,10 @@
 *Databases and database client libraries*
 
 * [Datascript](https://github.com/tonsky/datascript) ⭐ 5,798 | 🐛 76 | 🌐 Clojure | 📅 2026-08-15
-* [xtdb](https://github.com/xtdb/xtdb) ⭐ 3,104 | 🐛 674 | 🌐 Clojure | 📅 2026-11-27: bitemporal database for SQL, Datalog & graph queries
-* [Datahike](https://github.com/replikativ/datahike) ⭐ 1,890 | 🐛 109 | 🌐 Clojure | 📅 2026-11-27
+* [xtdb](https://github.com/xtdb/xtdb) ⭐ 3,104 | 🐛 676 | 🌐 Clojure | 📅 2026-11-27: bitemporal database for SQL, Datalog & graph queries
+* [Datahike](https://github.com/replikativ/datahike) ⭐ 1,890 | 🐛 110 | 🌐 Clojure | 📅 2026-11-28
 * [Datalevin](https://github.com/juji-io/datalevin) ⭐ 1,499 | 🐛 28 | 🌐 Clojure | 📅 2026-11-21
-* [next.jdbc](https://github.com/seancorfield/next-jdbc) ⭐ 870 | 🐛 0 | 🌐 Clojure | 📅 2026-11-19
+* [next.jdbc](https://github.com/seancorfield/next-jdbc) ⭐ 870 | 🐛 0 | 🌐 Clojure | 📅 2026-11-27
 * [clojure.java.jdbc](https://github.com/clojure/java.jdbc) ⭐ 731 | 🐛 1 | 🌐 Clojure | 📅 2026-01-02
 * [Spandex](https://github.com/mpenet/spandex) ⭐ 264 | 🐛 1 | 🌐 Clojure | 📅 2025-12-02: for ElasticSearch
 * [Alia](https://github.com/mpenet/alia) ⭐ 245 | 🐛 6 | 🌐 Clojure | 📅 2025-12-16: for Cassandra
@@ -285,7 +285,7 @@
 
 *Libraries for developing RESTful APIs.*
 
-* [reitit](https://github.com/metosin/reitit) ⭐ 1,593 | 🐛 81 | 🌐 Clojure | 📅 2026-11-20
+* [reitit](https://github.com/metosin/reitit) ⭐ 1,593 | 🐛 81 | 🌐 Clojure | 📅 2026-11-28
 * [Compojure-api](https://github.com/metosin/compojure-api) ⭐ 1,123 | 🐛 54 | 🌐 Clojure | 📅 2024-11-04
 * [yada](https://github.com/juxt/yada) ⭐ 733 | 🐛 115 | 🌐 HTML | 📅 2023-04-06
 * [Friboo](https://github.com/zalando/friboo) ⚠️ Archived
@@ -316,7 +316,7 @@
 *Libraries for validating data.*
 
 * [Prismatic's schema](https://github.com/plumatic/schema) ⭐ 2,464 | 🐛 27 | 🌐 Clojure | 📅 2026-08-09
-* [Malli](https://github.com/metosin/malli) ⭐ 1,777 | 🐛 140 | 🌐 Clojure | 📅 2026-11-22
+* [Malli](https://github.com/metosin/malli) ⭐ 1,778 | 🐛 140 | 🌐 Clojure | 📅 2026-11-22
 * [Orchestra](https://github.com/jeaye/orchestra) ⭐ 625 | 🐛 9 | 🌐 Clojure | 📅 2021-01-01
 * [Bouncer](https://github.com/leonardoborges/bouncer) ⭐ 361 | 🐛 10 | 🌐 Clojure | 📅 2021-07-12
 * [Guardrails](https://github.com/fulcrologic/guardrails) ⭐ 259 | 🐛 0 | 🌐 Clojure | 📅 2026-11-05
@@ -334,7 +334,7 @@
 ## Pattern Matching
 
 * [core.match](https://github.com/clojure/core.match) ⭐ 1,219 | 🐛 1 | 🌐 Clojure | 📅 2025-12-30
-* [Meander](https://github.com/noprompt/meander) ⭐ 986 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08
+* [Meander](https://github.com/noprompt/meander) ⭐ 987 | 🐛 21 | 🌐 Clojure | 📅 2023-09-08
 * [defun](https://github.com/killme2008/defun) ⭐ 501 | 🐛 3 | 🌐 Clojure | 📅 2023-10-20
 * [Akar](https://github.com/missingfaktor/akar) ⭐ 182 | 🐛 0 | 🌐 Python | 📅 2026-04-26
 * [Verbal-Exprejon](https://github.com/WeshGuillaume/Verbal-Exprejon) ⭐ 89 | 🐛 0 | 🌐 Clojure | 📅 2016-05-12
@@ -374,7 +374,7 @@
 
 ## Code Analysis and Linter
 
-* [clj-kondo](https://github.com/borkdude/clj-kondo) ⭐ 1,868 | 🐛 141 | 🌐 Clojure | 📅 2026-11-27
+* [clj-kondo](https://github.com/borkdude/clj-kondo) ⭐ 1,868 | 🐛 140 | 🌐 Clojure | 📅 2026-11-27
 * [kibit](https://github.com/jonase/kibit) ⭐ 1,753 | 🐛 54 | 🌐 Clojure | 📅 2024-05-22
 * [eastwood](https://github.com/jonase/eastwood) ⭐ 1,082 | 🐛 37 | 🌐 Clojure | 📅 2024-07-10
 * [spectrum](https://github.com/arohner/spectrum) ⭐ 603 | 🐛 14 | 🌐 Clojure | 📅 2021-04-17
@@ -393,7 +393,7 @@ anylysis and visualization.*
 * [Onyx](https://github.com/onyx-platform/onyx) ⚠️ Archived
 * [Neanderthal](https://github.com/uncomplicate/neanderthal) ⭐ 1,130 | 🐛 8 | 🌐 Clojure | 📅 2026-08-19
 * [Neanderthal - fast matrix and linear algebra](https://github.com/uncomplicate/neanderthal) ⭐ 1,130 | 🐛 8 | 🌐 Clojure | 📅 2026-08-19
-* [Loom - graph library for Clojure](https://github.com/aysylu/loom) ⭐ 893 | 🐛 16 | 🌐 Clojure | 📅 2026-11-21
+* [Loom - graph library for Clojure](https://github.com/aysylu/loom) ⭐ 893 | 🐛 17 | 🌐 Clojure | 📅 2026-11-21
 * [flambo](https://github.com/yieldbot/flambo) ⭐ 599 | 🐛 14 | 🌐 Clojure | 📅 2018-07-31
 * [sparklling](https://github.com/gorillalabs/sparkling) ⭐ 448 | 🐛 16 | 🌐 Clojure | 📅 2022-03-10
 * [Bayadera - Bayesian Data Analysis on the GPU](https://github.com/uncomplicate/bayadera) ⭐ 373 | 🐛 4 | 🌐 Clojure | 📅 2020-09-10
@@ -405,7 +405,7 @@ anylysis and visualization.*
 
 ## Machine Learning
 
-* [Deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) ⭐ 14,287 | 🐛 60 | 🌐 Java | 📅 2026-10-05
+* [Deeplearning4j](https://github.com/deeplearning4j/deeplearning4j) ⭐ 14,287 | 🐛 62 | 🌐 Java | 📅 2026-10-05
 * [cortex](https://github.com/originrose/cortex) ⭐ 1,267 | 🐛 29 | 🌐 Clojure | 📅 2018-09-10
 * [neanderthal](https://github.com/uncomplicate/neanderthal) ⭐ 1,130 | 🐛 8 | 🌐 Clojure | 📅 2026-08-19: fast matrix library
 * [bayadera](https://github.com/uncomplicate/bayadera) ⭐ 373 | 🐛 4 | 🌐 Clojure | 📅 2020-09-10: bayesian data analysis on the GPU
@@ -424,7 +424,7 @@ anylysis and visualization.*
 * [Clatern](https://github.com/rinuboney/clatern) ⭐ 66 | 🐛 7 | 🌐 Clojure | 📅 2015-08-10
 * [Statistiker](https://github.com/clojurewerkz/statistiker) ⭐ 64 | 🐛 2 | 🌐 Clojure | 📅 2015-07-06
 * [clj-bigml](https://github.com/bigmlcom/clj-bigml) ⭐ 50 | 🐛 1 | 🌐 Clojure | 📅 2018-03-27
-* [vis](https://github.com/Blockether/vis) ⭐ 20 | 🐛 1 | 🌐 Clojure | 📅 2026-11-27: open-source coding agent written in Clojure; the model writes Python, folds its own context and runs evals on your own tasks
+* [vis](https://github.com/Blockether/vis) ⭐ 20 | 🐛 1 | 🌐 Clojure | 📅 2026-11-28: open-source coding agent written in Clojure; the model writes Python, folds its own context and runs evals on your own tasks
 * [clj-synapses](https://github.com/mrdimosthenis/clj-synapses) ⭐ 2 | 🐛 0 | 🌐 Clojure | 📅 2021-08-15
 * [MXNet - Clojure API](https://mxnet.apache.org/versions/1.7.0/api/clojure)
 * [Anglican](https://probprog.github.io/anglican/)
@@ -468,7 +468,7 @@ anylysis and visualization.*
 * [Calva (VSCode)](https://github.com/BetterThanTomorrow/calva) ⭐ 2,100 | 🐛 440 | 🌐 TypeScript | 📅 2026-11-27
 * [smartparens (Emacs)](https://github.com/Fuco1/smartparens) ⭐ 1,941 | 🐛 253 | 🌐 Emacs Lisp | 📅 2026-01-29
 * [vim-fireplace (Vim)](https://github.com/tpope/vim-fireplace) ⭐ 1,755 | 🐛 33 | 🌐 Vim Script | 📅 2024-11-01
-* [clojure-lsp (multiple editors)](https://github.com/clojure-lsp/clojure-lsp) ⭐ 1,324 | 🐛 240 | 🌐 Clojure | 📅 2026-11-26
+* [clojure-lsp (multiple editors)](https://github.com/clojure-lsp/clojure-lsp) ⭐ 1,324 | 🐛 240 | 🌐 Clojure | 📅 2026-11-27
 * [aggressive-indent (Emacs)](https://github.com/Malabarba/aggressive-indent-mode) ⭐ 881 | 🐛 37 | 🌐 Emacs Lisp | 📅 2024-07-07
 * [rainbow-delimiters (Emacs)](https://github.com/Fanael/rainbow-delimiters) ⭐ 755 | 🐛 18 | 🌐 Emacs Lisp | 📅 2023-08-30
 * [vim-iced (Vim)](https://github.com/liquidz/vim-iced) ⚠️ Archived
@@ -492,7 +492,7 @@ anylysis and visualization.*
 
 ## Literate Programming
 
-* [klipse](https://github.com/viebel/klipse) ⭐ 3,131 | 🐛 83 | 🌐 HTML | 📅 2024-10-01
+* [klipse](https://github.com/viebel/klipse) ⭐ 3,130 | 🐛 83 | 🌐 HTML | 📅 2024-10-01
 * [marginalia](https://github.com/gdeer81/marginalia) ⭐ 841 | 🐛 44 | 🌐 Clojure | 📅 2026-07-30
 * [blackfog](https://github.com/neromous/blackfog.dsl) ⭐ 11 | 🐛 0 | 🌐 Clojure | 📅 2025-05-19
 
@@ -607,4 +607,4 @@ anylysis and visualization.*
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
