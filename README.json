@@ -20,11 +20,11 @@
                 "id": 30203935,
                 "language": "Clojure",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T06:54:44Z",
-                "open_issues": 4798,
+                "last_commit": "2027-01-01T17:07:24Z",
+                "open_issues": 4826,
                 "owner": "metabase",
                 "repo": "metabase",
-                "stars": 50760,
+                "stars": 51206,
                 "topics": [
                   "analytics",
                   "bi",
@@ -59,12 +59,12 @@
                 "homepage": null,
                 "id": 9433979,
                 "language": "Clojure",
-                "license": null,
-                "last_commit": "2026-11-29T19:35:28Z",
-                "open_issues": 68,
+                "license": "EPL-1.0",
+                "last_commit": "2026-12-29T19:05:27Z",
+                "open_issues": 43,
                 "owner": "jepsen-io",
                 "repo": "jepsen",
-                "stars": 7610,
+                "stars": 7633,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -85,7 +85,7 @@
                 "open_issues": 32,
                 "owner": "oakes",
                 "repo": "Nightcode",
-                "stars": 1401,
+                "stars": 1402,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -133,7 +133,7 @@
                 "open_issues": 39,
                 "owner": "braidchat",
                 "repo": "braid",
-                "stars": 937,
+                "stars": 938,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -227,7 +227,7 @@
                 "open_issues": 23,
                 "owner": "pkamenarsky",
                 "repo": "atea",
-                "stars": 613,
+                "stars": 612,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -244,11 +244,11 @@
                 "id": 637955558,
                 "language": "Clojure",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T20:30:16Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-30T18:21:50Z",
+                "open_issues": 8,
                 "owner": "OneKeePass",
                 "repo": "desktop",
-                "stars": 535,
+                "stars": 549,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -294,7 +294,7 @@
                 "open_issues": 28,
                 "owner": "puppetlabs",
                 "repo": "puppetdb",
-                "stars": 306,
+                "stars": 305,
                 "topics": [
                   "clojure",
                   "puppet",
@@ -367,7 +367,7 @@
                 "open_issues": 7,
                 "owner": "maitria",
                 "repo": "avi",
-                "stars": 219,
+                "stars": 218,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:06.060Z"
@@ -464,14 +464,13 @@
                 "id": 266231149,
                 "language": "Clojure",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T06:57:00Z",
-                "open_issues": 926,
+                "last_commit": "2027-01-01T16:47:38Z",
+                "open_issues": 968,
                 "owner": "logseq",
                 "repo": "logseq",
-                "stars": 45776,
+                "stars": 46121,
                 "topics": [
                   "clojure",
-                  "clojurescript",
                   "git",
                   "graph",
                   "knowledge-base",
@@ -479,6 +478,7 @@
                   "local-first",
                   "markdown",
                   "note-taking",
+                  "ocaml",
                   "org-mode",
                   "pkm"
                 ]
@@ -505,10 +505,10 @@
                 "language": "Assembly",
                 "license": "NOASSERTION",
                 "last_commit": "2025-10-22T16:42:57Z",
-                "open_issues": 61,
+                "open_issues": 62,
                 "owner": "kanaka",
                 "repo": "mal",
-                "stars": 10780,
+                "stars": 10802,
                 "topics": [
                   "bash",
                   "c",
@@ -537,20 +537,20 @@
             {
               "node_type": "item",
               "title": "jank",
-              "description": "jank-lang/jank",
+              "description": "clojurenative/clojurenative",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "jank is the native Clojure dialect with seamless C++ interop.",
+                "description": "ClojureNative is the native Clojure dialect on LLVM with seamless C++ interop.",
                 "homepage": "https://jank-lang.org",
                 "id": 21428070,
                 "language": "C++",
                 "license": "MPL-2.0",
-                "last_commit": "2026-12-01T19:32:00Z",
-                "open_issues": 93,
-                "owner": "jank-lang",
-                "repo": "jank",
-                "stars": 3416,
+                "last_commit": "2026-12-31T18:34:45Z",
+                "open_issues": 101,
+                "owner": "clojurenative",
+                "repo": "clojurenative",
+                "stars": 3497,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -578,11 +578,11 @@
                 "id": 35055585,
                 "language": "Emacs Lisp",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T21:15:25Z",
+                "last_commit": "2026-12-04T03:53:35Z",
                 "open_issues": 0,
                 "owner": "LuxLang",
                 "repo": "lux",
-                "stars": 1750,
+                "stars": 1754,
                 "topics": [
                   "clojure",
                   "functional-languages",
@@ -618,7 +618,7 @@
                 "open_issues": 6,
                 "owner": "turbopape",
                 "repo": "scheje",
-                "stars": 148,
+                "stars": 147,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -682,7 +682,7 @@
             "open_issues": 2,
             "owner": "clojure",
             "repo": "core.async",
-            "stars": 2055,
+            "stars": 2057,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -700,10 +700,10 @@
             "language": "Clojure",
             "license": "MIT",
             "last_commit": "2023-09-08T14:28:43Z",
-            "open_issues": 21,
+            "open_issues": 20,
             "owner": "noprompt",
             "repo": "meander",
-            "stars": 987,
+            "stars": 989,
             "topics": [
               "logic-programming",
               "pattern-matching",
@@ -731,7 +731,7 @@
             "open_issues": 50,
             "owner": "leonoel",
             "repo": "missionary",
-            "stars": 803,
+            "stars": 809,
             "topics": [
               "clojure",
               "clojurescript",
@@ -832,7 +832,7 @@
             "open_issues": 37,
             "owner": "redplanetlabs",
             "repo": "specter",
-            "stars": 2629,
+            "stars": 2628,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -892,10 +892,10 @@
             "language": "Clojure",
             "license": "MIT",
             "last_commit": "2023-09-08T14:28:43Z",
-            "open_issues": 21,
+            "open_issues": 20,
             "owner": "noprompt",
             "repo": "meander",
-            "stars": 987,
+            "stars": 989,
             "topics": [
               "logic-programming",
               "pattern-matching",
@@ -919,7 +919,7 @@
             "id": 13081451,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-28T01:10:23Z",
+            "last_commit": "2026-12-20T17:16:21Z",
             "open_issues": 2,
             "owner": "clj-commons",
             "repo": "durable-queue",
@@ -940,7 +940,7 @@
             "id": 1924859,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-03T19:18:52Z",
+            "last_commit": "2026-12-08T20:53:55Z",
             "open_issues": 2,
             "owner": "clj-commons",
             "repo": "ordered",
@@ -1072,8 +1072,8 @@
             "id": 13677,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2025-09-15T14:44:43Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-17T15:55:00Z",
+            "open_issues": 8,
             "owner": "weavejester",
             "repo": "compojure",
             "stars": 4114,
@@ -1094,15 +1094,15 @@
           "repo_info": {
             "archived": false,
             "description": "The Pedestal Server-side Libraries",
-            "homepage": "https://pedestal.io/pedestal/0.8/",
+            "homepage": "https://pedestal.io/pedestal/1.0",
             "id": 8560576,
             "language": "Clojure",
             "license": null,
-            "last_commit": "2026-11-27T17:55:52Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-14T17:30:08Z",
+            "open_issues": 20,
             "owner": "pedestal",
             "repo": "pedestal",
-            "stars": 2781,
+            "stars": 2786,
             "topics": [
               "clojure",
               "pedestal"
@@ -1126,7 +1126,7 @@
             "open_issues": 1,
             "owner": "fulcrologic",
             "repo": "fulcro",
-            "stars": 1615,
+            "stars": 1618,
             "topics": [
               "clojurescript",
               "data-driven",
@@ -1150,11 +1150,11 @@
             "id": 99566414,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T16:01:21Z",
+            "last_commit": "2026-12-14T18:58:34Z",
             "open_issues": 80,
             "owner": "metosin",
             "repo": "reitit",
-            "stars": 1594,
+            "stars": 1604,
             "topics": [
               "clojure",
               "clojurescript",
@@ -1187,7 +1187,7 @@
             "open_issues": 12,
             "owner": "duct-framework",
             "repo": "duct",
-            "stars": 1155,
+            "stars": 1156,
             "topics": [
               "clojure",
               "framework",
@@ -1213,7 +1213,7 @@
             "open_issues": 54,
             "owner": "metosin",
             "repo": "compojure-api",
-            "stars": 1123,
+            "stars": 1124,
             "topics": [
               "api",
               "async",
@@ -1246,7 +1246,7 @@
             "open_issues": 115,
             "owner": "juxt",
             "repo": "yada",
-            "stars": 733,
+            "stars": 732,
             "topics": [
               "bidi",
               "clojure",
@@ -1274,7 +1274,7 @@
             "open_issues": 21,
             "owner": "metasoarous",
             "repo": "datsys",
-            "stars": 232,
+            "stars": 231,
             "topics": [
               "clojure",
               "clojurescript",
@@ -1308,7 +1308,7 @@
             "open_issues": 3,
             "owner": "stuartsierra",
             "repo": "component",
-            "stars": 2168,
+            "stars": 2170,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -1329,7 +1329,7 @@
             "open_issues": 15,
             "owner": "weavejester",
             "repo": "integrant",
-            "stars": 1371,
+            "stars": 1372,
             "topics": [
               "clojure",
               "data-driven",
@@ -1354,7 +1354,7 @@
             "open_issues": 30,
             "owner": "tolitius",
             "repo": "mount",
-            "stars": 1255,
+            "stars": 1254,
             "topics": [
               "clojure",
               "clojurescript",
@@ -1400,7 +1400,7 @@
             "open_issues": 9,
             "owner": "juxt",
             "repo": "clip",
-            "stars": 239,
+            "stars": 238,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -1417,7 +1417,7 @@
             "id": 342392136,
             "language": "Clojure",
             "license": "EUPL-1.2",
-            "last_commit": "2026-10-27T22:26:39Z",
+            "last_commit": "2026-12-05T01:06:40Z",
             "open_issues": 3,
             "owner": "piotr-yuxuan",
             "repo": "closeable-map",
@@ -1483,11 +1483,11 @@
             "id": 356756,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T16:39:48Z",
+            "last_commit": "2026-12-02T19:04:40Z",
             "open_issues": 94,
             "owner": "technomancy",
             "repo": "leiningen",
-            "stars": 7290,
+            "stars": 7286,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -1504,11 +1504,11 @@
             "id": 43973779,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-12T09:09:03Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-21T17:52:31Z",
+            "open_issues": 46,
             "owner": "thheller",
             "repo": "shadow-cljs",
-            "stars": 2411,
+            "stars": 2409,
             "topics": [
               "cljs",
               "clojurescript",
@@ -1534,7 +1534,7 @@
             "open_issues": 112,
             "owner": "boot-clj",
             "repo": "boot",
-            "stars": 1747,
+            "stars": 1751,
             "topics": [
               "boot",
               "boot-clj",
@@ -1620,7 +1620,7 @@
           "description": "clj-time/clj-time",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "A date and time library for Clojure, wrapping the Joda Time library.",
             "homepage": null,
             "id": 2581048,
@@ -1820,10 +1820,10 @@
             "language": "Clojure",
             "license": "MIT",
             "last_commit": "2026-11-10T14:22:38Z",
-            "open_issues": 40,
+            "open_issues": 42,
             "owner": "ring-clojure",
             "repo": "ring",
-            "stars": 3890,
+            "stars": 3895,
             "topics": [
               "clojure",
               "http",
@@ -1845,11 +1845,11 @@
             "id": 761350,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:35:42Z",
-            "open_issues": 50,
+            "last_commit": "2026-12-21T09:39:26Z",
+            "open_issues": 51,
             "owner": "clj-commons",
             "repo": "aleph",
-            "stars": 2590,
+            "stars": 2591,
             "topics": [
               "clojure",
               "http",
@@ -1874,11 +1874,11 @@
             "id": 3701855,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-22T13:32:28Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-09T07:17:04Z",
+            "open_issues": 37,
             "owner": "http-kit",
             "repo": "http-kit",
-            "stars": 2564,
+            "stars": 2570,
             "topics": [
               "async",
               "clojure",
@@ -1901,11 +1901,11 @@
             "id": 2344720,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-07-30T22:13:14Z",
+            "last_commit": "2026-12-30T18:42:31Z",
             "open_issues": 68,
             "owner": "dakrone",
             "repo": "clj-http",
-            "stars": 1827,
+            "stars": 1828,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -1922,7 +1922,7 @@
             "id": 191013415,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2025-07-16T13:20:14Z",
+            "last_commit": "2026-12-18T06:01:23Z",
             "open_issues": 22,
             "owner": "gnarroway",
             "repo": "hato",
@@ -1974,7 +1974,7 @@
             "open_issues": 76,
             "owner": "tonsky",
             "repo": "datascript",
-            "stars": 5798,
+            "stars": 5805,
             "topics": [
               "clojure",
               "clojurescript",
@@ -1997,11 +1997,11 @@
             "id": 125824259,
             "language": "Clojure",
             "license": "MPL-2.0",
-            "last_commit": "2026-12-01T18:02:47Z",
-            "open_issues": 696,
+            "last_commit": "2026-12-28T04:06:25Z",
+            "open_issues": 739,
             "owner": "xtdb",
             "repo": "xtdb",
-            "stars": 3108,
+            "stars": 3126,
             "topics": [
               "bitemporal",
               "database",
@@ -2025,11 +2025,11 @@
             "id": 116407410,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-02T06:42:23Z",
-            "open_issues": 104,
+            "last_commit": "2027-01-01T11:30:07Z",
+            "open_issues": 62,
             "owner": "replikativ",
             "repo": "datahike",
-            "stars": 1889,
+            "stars": 1894,
             "topics": [
               "clojure",
               "database",
@@ -2052,11 +2052,11 @@
             "id": 270858421,
             "language": "Clojure",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-02T05:43:14Z",
-            "open_issues": 26,
+            "last_commit": "2027-01-01T14:16:50Z",
+            "open_issues": 28,
             "owner": "datalevin",
             "repo": "datalevin",
-            "stars": 1500,
+            "stars": 1507,
             "topics": [
               "ai-native",
               "client-server-database",
@@ -2082,11 +2082,11 @@
             "id": 164999650,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:39:42Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-31T13:32:54Z",
+            "open_issues": 1,
             "owner": "seancorfield",
             "repo": "next-jdbc",
-            "stars": 871,
+            "stars": 875,
             "topics": [
               "jdbc"
             ]
@@ -2130,7 +2130,7 @@
             "open_issues": 1,
             "owner": "mpenet",
             "repo": "spandex",
-            "stars": 264,
+            "stars": 263,
             "topics": [
               "clojure",
               "elasticsearch",
@@ -2155,7 +2155,7 @@
             "open_issues": 6,
             "owner": "mpenet",
             "repo": "alia",
-            "stars": 245,
+            "stars": 244,
             "topics": [
               "cassandra",
               "clojure"
@@ -2312,11 +2312,11 @@
             "id": 23160980,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-06-16T15:20:38Z",
+            "last_commit": "2026-12-19T18:44:31Z",
             "open_issues": 1,
             "owner": "tomekw",
             "repo": "hikari-cp",
-            "stars": 434,
+            "stars": 433,
             "topics": [
               "clojure",
               "clojure-library",
@@ -2375,11 +2375,11 @@
             "id": 2901792,
             "language": "Clojure",
             "license": null,
-            "last_commit": "2026-11-30T14:51:59Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-31T22:54:58Z",
+            "open_issues": 7,
             "owner": "yogthos",
             "repo": "migratus",
-            "stars": 691,
+            "stars": 692,
             "topics": [
               "clojure-library",
               "migrations"
@@ -2403,7 +2403,7 @@
             "open_issues": 18,
             "owner": "weavejester",
             "repo": "ragtime",
-            "stars": 643,
+            "stars": 642,
             "topics": [
               "clojure",
               "database",
@@ -2495,11 +2495,11 @@
             "id": 4305674,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T09:12:33Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-22T12:41:08Z",
+            "open_issues": 5,
             "owner": "taoensso",
             "repo": "carmine",
-            "stars": 1179,
+            "stars": 1180,
             "topics": [
               "clojure",
               "epl",
@@ -2526,7 +2526,7 @@
             "open_issues": 6,
             "owner": "lerouxrgd",
             "repo": "celtuce",
-            "stars": 49,
+            "stars": 48,
             "topics": [
               "clojure",
               "lettuce",
@@ -2554,10 +2554,10 @@
             "language": "Clojure",
             "license": "MIT",
             "last_commit": "2026-11-24T21:01:45Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "dakrone",
             "repo": "cheshire",
-            "stars": 1563,
+            "stars": 1565,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -2574,11 +2574,11 @@
             "id": 92176815,
             "language": "Clojure",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-18T10:30:51Z",
-            "open_issues": 24,
+            "last_commit": "2026-12-21T15:43:39Z",
+            "open_issues": 18,
             "owner": "metosin",
             "repo": "jsonista",
-            "stars": 477,
+            "stars": 480,
             "topics": [
               "clojure",
               "jackson",
@@ -2666,11 +2666,11 @@
             "id": 5020045,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T18:44:18Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-31T14:02:05Z",
+            "open_issues": 3,
             "owner": "seancorfield",
             "repo": "honeysql",
-            "stars": 1935,
+            "stars": 1940,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -2691,7 +2691,7 @@
             "open_issues": 79,
             "owner": "korma",
             "repo": "Korma",
-            "stars": 1465,
+            "stars": 1460,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -2712,7 +2712,7 @@
             "open_issues": 23,
             "owner": "metabase",
             "repo": "toucan",
-            "stars": 576,
+            "stars": 575,
             "topics": [
               "clojure",
               "flexible",
@@ -2983,8 +2983,8 @@
             "id": 223576218,
             "language": "Clojure",
             "license": "EPL-2.0",
-            "last_commit": "2026-10-04T21:40:12Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-15T15:25:41Z",
+            "open_issues": 14,
             "owner": "theronic",
             "repo": "eacl",
             "stars": 99,
@@ -3026,11 +3026,11 @@
             "id": 99566414,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T16:01:21Z",
+            "last_commit": "2026-12-14T18:58:34Z",
             "open_issues": 80,
             "owner": "metosin",
             "repo": "reitit",
-            "stars": 1594,
+            "stars": 1604,
             "topics": [
               "clojure",
               "clojurescript",
@@ -3063,7 +3063,7 @@
             "open_issues": 54,
             "owner": "metosin",
             "repo": "compojure-api",
-            "stars": 1123,
+            "stars": 1124,
             "topics": [
               "api",
               "async",
@@ -3096,7 +3096,7 @@
             "open_issues": 115,
             "owner": "juxt",
             "repo": "yada",
-            "stars": 733,
+            "stars": 732,
             "topics": [
               "bidi",
               "clojure",
@@ -3186,7 +3186,7 @@
             "open_issues": 27,
             "owner": "weavejester",
             "repo": "hiccup",
-            "stars": 2855,
+            "stars": 2861,
             "topics": [
               "clojure",
               "hiccup",
@@ -3211,7 +3211,7 @@
             "open_issues": 31,
             "owner": "cgrand",
             "repo": "enlive",
-            "stars": 1616,
+            "stars": 1615,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -3228,11 +3228,11 @@
             "id": 11588994,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-10-03T17:28:28Z",
-            "open_issues": 22,
+            "last_commit": "2026-12-31T19:23:16Z",
+            "open_issues": 17,
             "owner": "yogthos",
             "repo": "Selmer",
-            "stars": 1048,
+            "stars": 1049,
             "topics": [
               "clojure",
               "html",
@@ -3285,7 +3285,7 @@
             "open_issues": 27,
             "owner": "plumatic",
             "repo": "schema",
-            "stars": 2464,
+            "stars": 2466,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -3302,11 +3302,11 @@
             "id": 187269923,
             "language": "Clojure",
             "license": "EPL-2.0",
-            "last_commit": "2026-12-01T16:06:05Z",
-            "open_issues": 140,
+            "last_commit": "2026-12-28T22:14:47Z",
+            "open_issues": 136,
             "owner": "metosin",
             "repo": "malli",
-            "stars": 1778,
+            "stars": 1784,
             "topics": [
               "clojure",
               "clojurescript",
@@ -3340,7 +3340,7 @@
             "open_issues": 9,
             "owner": "jeaye",
             "repo": "orchestra",
-            "stars": 625,
+            "stars": 627,
             "topics": [
               "clojure",
               "defn-spec",
@@ -3387,7 +3387,7 @@
             "id": 218070981,
             "language": "Clojure",
             "license": "EPL-2.0",
-            "last_commit": "2026-11-05T03:38:14Z",
+            "last_commit": "2026-12-28T21:51:28Z",
             "open_issues": 0,
             "owner": "fulcrologic",
             "repo": "guardrails",
@@ -3503,10 +3503,10 @@
             "language": "Clojure",
             "license": "MIT",
             "last_commit": "2023-09-08T14:28:43Z",
-            "open_issues": 21,
+            "open_issues": 20,
             "owner": "noprompt",
             "repo": "meander",
-            "stars": 987,
+            "stars": 989,
             "topics": [
               "logic-programming",
               "pattern-matching",
@@ -3560,7 +3560,7 @@
             "open_issues": 0,
             "owner": "missingfaktor",
             "repo": "akar",
-            "stars": 182,
+            "stars": 183,
             "topics": [
               "clojure",
               "functional-programming",
@@ -3637,7 +3637,7 @@
             "open_issues": 2,
             "owner": "clojure",
             "repo": "core.async",
-            "stars": 2055,
+            "stars": 2057,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -3655,10 +3655,10 @@
             "language": "Clojure",
             "license": null,
             "last_commit": "2026-03-16T13:27:37Z",
-            "open_issues": 33,
+            "open_issues": 35,
             "owner": "clj-commons",
             "repo": "manifold",
-            "stars": 1058,
+            "stars": 1057,
             "topics": [
               "async",
               "clojure",
@@ -3712,7 +3712,7 @@
             "open_issues": 22,
             "owner": "nilenso",
             "repo": "goose",
-            "stars": 316,
+            "stars": 317,
             "topics": [
               "asynchronous",
               "background-processing",
@@ -3819,11 +3819,11 @@
             "id": 761350,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-12-01T15:35:42Z",
-            "open_issues": 50,
+            "last_commit": "2026-12-21T09:39:26Z",
+            "open_issues": 51,
             "owner": "clj-commons",
             "repo": "aleph",
-            "stars": 2590,
+            "stars": 2591,
             "topics": [
               "clojure",
               "http",
@@ -3848,8 +3848,8 @@
             "id": 17054460,
             "language": "Clojure",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T07:30:26Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-03T04:15:52Z",
+            "open_issues": 3,
             "owner": "taoensso",
             "repo": "sente",
             "stars": 1792,
@@ -3975,11 +3975,11 @@
             "id": 137817093,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:24:18Z",
+            "last_commit": "2026-12-22T18:04:05Z",
             "open_issues": 10,
             "owner": "nubank",
             "repo": "state-flow",
-            "stars": 391,
+            "stars": 394,
             "topics": [
               "nubank-stable"
             ]
@@ -4046,11 +4046,11 @@
             "id": 176829714,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-12-01T12:03:23Z",
-            "open_issues": 124,
+            "last_commit": "2026-12-30T22:14:23Z",
+            "open_issues": 110,
             "owner": "clj-kondo",
             "repo": "clj-kondo",
-            "stars": 1872,
+            "stars": 1879,
             "topics": [
               "clojure",
               "clojurescript",
@@ -4078,7 +4078,7 @@
             "open_issues": 54,
             "owner": "clj-commons",
             "repo": "kibit",
-            "stars": 1753,
+            "stars": 1754,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -4099,7 +4099,7 @@
             "open_issues": 37,
             "owner": "jonase",
             "repo": "eastwood",
-            "stars": 1082,
+            "stars": 1081,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -4225,7 +4225,7 @@
             "open_issues": 13,
             "owner": "NoahTheDuke",
             "repo": "splint",
-            "stars": 147,
+            "stars": 149,
             "topics": [
               "clojure",
               "linter"
@@ -4300,10 +4300,10 @@
             "language": "Clojure",
             "license": "EPL-1.0",
             "last_commit": "2026-08-19T15:51:37Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "uncomplicate",
             "repo": "neanderthal",
-            "stars": 1130,
+            "stars": 1131,
             "topics": [
               "api",
               "clojure",
@@ -4338,10 +4338,10 @@
             "language": "Clojure",
             "license": "EPL-1.0",
             "last_commit": "2026-08-19T15:51:37Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "uncomplicate",
             "repo": "neanderthal",
-            "stars": 1130,
+            "stars": 1131,
             "topics": [
               "api",
               "clojure",
@@ -4379,7 +4379,7 @@
             "open_issues": 17,
             "owner": "clj-commons",
             "repo": "loom",
-            "stars": 893,
+            "stars": 894,
             "topics": [
               "clojure",
               "clojurescript",
@@ -4485,7 +4485,7 @@
             "open_issues": 2,
             "owner": "uncomplicate",
             "repo": "clojurecl",
-            "stars": 285,
+            "stars": 283,
             "topics": [
               "amd-opencl",
               "clojure",
@@ -4517,7 +4517,7 @@
             "open_issues": 1,
             "owner": "uncomplicate",
             "repo": "clojurecuda",
-            "stars": 210,
+            "stars": 208,
             "topics": [
               "clojure",
               "clojure-library",
@@ -4575,11 +4575,11 @@
             "id": 14734876,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-05T04:51:37Z",
-            "open_issues": 62,
+            "last_commit": "2027-01-01T13:26:20Z",
+            "open_issues": 68,
             "owner": "deeplearning4j",
             "repo": "deeplearning4j",
-            "stars": 14294,
+            "stars": 14302,
             "topics": [
               "artificial-intelligence",
               "clojure",
@@ -4616,7 +4616,7 @@
             "open_issues": 29,
             "owner": "rosejn",
             "repo": "cortex",
-            "stars": 1267,
+            "stars": 1269,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -4634,10 +4634,10 @@
             "language": "Clojure",
             "license": "EPL-1.0",
             "last_commit": "2026-08-19T15:51:37Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "uncomplicate",
             "repo": "neanderthal",
-            "stars": 1130,
+            "stars": 1131,
             "topics": [
               "api",
               "clojure",
@@ -4733,7 +4733,7 @@
             "open_issues": 2,
             "owner": "uncomplicate",
             "repo": "clojurecl",
-            "stars": 285,
+            "stars": 283,
             "topics": [
               "amd-opencl",
               "clojure",
@@ -4765,7 +4765,7 @@
             "open_issues": 2,
             "owner": "scicloj",
             "repo": "scicloj.ml",
-            "stars": 237,
+            "stars": 236,
             "topics": [
               "classification",
               "clojure",
@@ -4798,7 +4798,7 @@
             "open_issues": 1,
             "owner": "uncomplicate",
             "repo": "clojurecuda",
-            "stars": 210,
+            "stars": 208,
             "topics": [
               "clojure",
               "clojure-library",
@@ -4891,7 +4891,7 @@
             "open_issues": 3,
             "owner": "kieranbrowne",
             "repo": "clojure-tensorflow",
-            "stars": 114,
+            "stars": 113,
             "topics": [
               "clojure",
               "interop",
@@ -5058,20 +5058,20 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A coding agent that you adapt to your tools and measure on your own tasks.",
+            "description": "An agent harness you adapt to your tools and measure on your own tasks.",
             "homepage": "https://vis.blockether.com/",
             "id": 1207377257,
-            "language": "Clojure",
+            "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T06:50:49Z",
-            "open_issues": 9,
+            "last_commit": "2027-01-01T17:15:23Z",
+            "open_issues": 0,
             "owner": "Blockether",
             "repo": "vis",
-            "stars": 20,
+            "stars": 25,
             "topics": [
               "agent",
+              "agent-harness",
               "anthropic",
-              "coding-agent",
               "openai",
               "sandbox",
               "vis"
@@ -5087,11 +5087,11 @@
           "repo_info": {
             "archived": false,
             "description": "A neural networks library for Clojure",
-            "homepage": "https://cljdoc.org/d/org.clojars.mrdimosthenis/clj-synapses/1.0.3/doc/readme",
+            "homepage": "https://cljdoc.org/d/org.clojars.mrdimosthenis/clj-synapses",
             "id": 395815068,
             "language": "Clojure",
             "license": null,
-            "last_commit": "2021-08-15T08:14:40Z",
+            "last_commit": "2026-12-17T09:58:13Z",
             "open_issues": 0,
             "owner": "mrdimosthenis",
             "repo": "clj-synapses",
@@ -5295,11 +5295,11 @@
             "id": 7987634,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2024-05-30T05:52:26Z",
-            "open_issues": 43,
+            "last_commit": "2026-12-19T09:27:16Z",
+            "open_issues": 41,
             "owner": "Engelberg",
             "repo": "instaparse",
-            "stars": 2832,
+            "stars": 2841,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5345,7 +5345,7 @@
             "open_issues": 7,
             "owner": "blancas",
             "repo": "kern",
-            "stars": 243,
+            "stars": 242,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5357,13 +5357,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "RSS/Atom Feed Parsing and Generating for Clojure. Bidirectional. Data-driven.",
+            "description": "RSS/Atom Feed Parsing and Generating for Clojure. Bidirectional. Data-driven. Native.",
             "homepage": null,
             "id": 144896043,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-04-11T17:36:01Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-26T08:27:33Z",
+            "open_issues": 0,
             "owner": "alekseysotnikov",
             "repo": "buran",
             "stars": 33,
@@ -5428,7 +5428,7 @@
             "open_issues": 4,
             "owner": "grammarly",
             "repo": "perseverance",
-            "stars": 191,
+            "stars": 192,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5500,7 +5500,7 @@
             "open_issues": 23,
             "owner": "oakes",
             "repo": "odoyle-rules",
-            "stars": 577,
+            "stars": 579,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5544,11 +5544,11 @@
             "id": 4118920,
             "language": "Emacs Lisp",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T14:39:29Z",
-            "open_issues": 24,
+            "last_commit": "2027-01-01T10:10:43Z",
+            "open_issues": 16,
             "owner": "clojure-emacs",
             "repo": "cider",
-            "stars": 3680,
+            "stars": 3683,
             "topics": [
               "cider",
               "clojure",
@@ -5575,7 +5575,7 @@
             "open_issues": 89,
             "owner": "Olical",
             "repo": "conjure",
-            "stars": 2161,
+            "stars": 2169,
             "topics": [
               "cider",
               "clojure",
@@ -5608,11 +5608,11 @@
             "id": 125431277,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T20:52:23Z",
-            "open_issues": 441,
+            "last_commit": "2026-12-31T13:01:00Z",
+            "open_issues": 432,
             "owner": "BetterThanTomorrow",
             "repo": "calva",
-            "stars": 2101,
+            "stars": 2110,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5630,10 +5630,10 @@
             "language": "Emacs Lisp",
             "license": "GPL-3.0",
             "last_commit": "2026-01-29T12:14:19Z",
-            "open_issues": 253,
+            "open_issues": 255,
             "owner": "Fuco1",
             "repo": "smartparens",
-            "stars": 1941,
+            "stars": 1943,
             "topics": [
               "emacs",
               "emacs-lisp",
@@ -5661,7 +5661,7 @@
             "open_issues": 33,
             "owner": "tpope",
             "repo": "vim-fireplace",
-            "stars": 1755,
+            "stars": 1753,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5678,11 +5678,11 @@
             "id": 127097119,
             "language": "Clojure",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:45:37Z",
-            "open_issues": 244,
+            "last_commit": "2026-12-28T20:55:16Z",
+            "open_issues": 269,
             "owner": "clojure-lsp",
             "repo": "clojure-lsp",
-            "stars": 1324,
+            "stars": 1326,
             "topics": [
               "clj",
               "clojure",
@@ -5714,7 +5714,7 @@
             "open_issues": 37,
             "owner": "Malabarba",
             "repo": "aggressive-indent-mode",
-            "stars": 881,
+            "stars": 880,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5787,7 +5787,7 @@
             "open_issues": 10,
             "owner": "junegunn",
             "repo": "rainbow_parentheses.vim",
-            "stars": 383,
+            "stars": 384,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5804,7 +5804,7 @@
             "id": 65747338,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T16:36:00Z",
+            "last_commit": "2026-12-16T15:41:02Z",
             "open_issues": 36,
             "owner": "avli",
             "repo": "clojureVSCode",
@@ -5897,7 +5897,7 @@
             "open_issues": 4,
             "owner": "venantius",
             "repo": "vim-eastwood",
-            "stars": 86,
+            "stars": 87,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -5951,7 +5951,7 @@
             "open_issues": 83,
             "owner": "viebel",
             "repo": "klipse",
-            "stars": 3130,
+            "stars": 3126,
             "topics": [
               "brainfuck",
               "clojure",
@@ -5992,7 +5992,7 @@
             "open_issues": 44,
             "owner": "clj-commons",
             "repo": "marginalia",
-            "stars": 842,
+            "stars": 843,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -6225,7 +6225,7 @@
             "open_issues": 97,
             "owner": "bhauman",
             "repo": "lein-figwheel",
-            "stars": 2870,
+            "stars": 2869,
             "topics": [
               "clojure",
               "clojurescript",
@@ -6252,7 +6252,7 @@
             "open_issues": 8,
             "owner": "venantius",
             "repo": "ultra",
-            "stars": 1232,
+            "stars": 1231,
             "topics": [
               "clojure",
               "repl",
@@ -6300,10 +6300,10 @@
             "language": "Clojure",
             "license": "Apache-2.0",
             "last_commit": "2026-11-22T19:17:07Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "clj-commons",
             "repo": "pretty",
-            "stars": 627,
+            "stars": 631,
             "topics": [
               "ansi-colors",
               "clojure",
@@ -6439,7 +6439,7 @@
             "open_issues": 2,
             "owner": "razum2um",
             "repo": "clj-debugger",
-            "stars": 271,
+            "stars": 270,
             "topics": [
               "clojure",
               "debugger"
@@ -6668,7 +6668,7 @@
             "open_issues": 1,
             "owner": "turbopape",
             "repo": "milestones",
-            "stars": 120,
+            "stars": 119,
             "topics": [
               "artificial-intelligence",
               "clojure",
@@ -6796,7 +6796,7 @@
             "id": 373318234,
             "language": "Clojure",
             "license": "EUPL-1.2",
-            "last_commit": "2026-11-30T19:34:31Z",
+            "last_commit": "2026-12-05T15:51:14Z",
             "open_issues": 18,
             "owner": "piotr-yuxuan",
             "repo": "malli-cli",
@@ -6867,7 +6867,7 @@
             "open_issues": 7,
             "owner": "daveray",
             "repo": "dorothy",
-            "stars": 251,
+            "stars": 250,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -7039,10 +7039,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-27T14:19:47Z",
-            "open_issues": 28,
+            "open_issues": 27,
             "owner": "bbatsov",
             "repo": "clojure-style-guide",
-            "stars": 4096,
+            "stars": 4100,
             "topics": [
               "clojure",
               "style-guide",
@@ -7067,7 +7067,7 @@
             "open_issues": 39,
             "owner": "clojure-cookbook",
             "repo": "clojure-cookbook",
-            "stars": 2621,
+            "stars": 2624,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:06.060Z"
@@ -7136,7 +7136,7 @@
             "open_issues": 10,
             "owner": "PEZ",
             "repo": "rich4clojure",
-            "stars": 240,
+            "stars": 242,
             "topics": [
               "clojure",
               "clojurescript",
@@ -7150,7 +7150,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:57:13.135Z",
+    "last_updated": "2027-01-01T17:23:59.186Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Clojure libraries and resources. Inspired by awesome-... stuff",
@@ -7159,10 +7159,10 @@
       "language": "Clojure",
       "license": null,
       "last_commit": "2026-11-27T09:13:01Z",
-      "open_issues": 0,
+      "open_issues": 4,
       "owner": "razum2um",
       "repo": "awesome-clojure",
-      "stars": 2854,
+      "stars": 2857,
       "topics": [
         "awesome-list",
         "clojure",
